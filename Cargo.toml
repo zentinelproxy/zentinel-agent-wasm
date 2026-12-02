@@ -1,6 +1,6 @@
 [package]
 name = "zentinel-agent-wasm"
-version = "0.4.1"
+version = "0.4.2"
 edition = "2021"
 rust-version = "1.97"
 authors = ["Zentinel Contributors"]
@@ -23,7 +23,7 @@ path = "src/main.rs"
 
 [dependencies]
 # Zentinel protocol
-zentinel-agent-protocol = "0.6"
+zentinel-agent-protocol = "0.6.69"
 
 # Async runtime
 tokio = { version = "1.40", features = ["full"] }
