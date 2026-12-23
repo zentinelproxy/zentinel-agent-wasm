@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://zentinelproxy.io">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/banner/zentinel-agent-wasm-banner-on-dark.svg">
-      <img alt="Zentinel WebAssembly agent" src="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/banner/zentinel-agent-wasm-banner-on-light.svg" height="64">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/readme/zentinel-agent-wasm-dark.webp">
+      <img alt="Zentinel WebAssembly agent: Your own request logic in WebAssembly." src="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/readme/zentinel-agent-wasm-light.webp">
     </picture>
   </a>
 </p>
